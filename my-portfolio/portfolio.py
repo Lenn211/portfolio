@@ -16,7 +16,7 @@ SLIDES = [
         "files": [
             "Clip.png",
             "Memor.png",
-            "bear_robot.jpeg",
+            "bear_robot.png",
         ]
     },
     {
@@ -285,13 +285,13 @@ COMM_TOOL_HTML = """
 
   <div class="project-card">
     <div class="hero">
-      <img src="/images/Communication_Tool.png" alt="Communication Tool"/>
+      <img src="/images/Communication_tool.png" alt="Communication Tool"/>
       <div class="hero-overlay">
         <h2>Communication Tool</h2>
       </div>
     </div>
     <div class="thumb-section">
-      <img src="/images/Communication_Tool2.jpg" alt="Components"/>
+      <img src="/images/Communication_tool2.jpg" alt="Components"/>
     </div>
   </div>
 
